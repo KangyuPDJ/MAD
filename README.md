@@ -16,7 +16,7 @@ The complete code will be uploaded after it is accepted.
 * Data Preparation
 
    * Download training challenge 1.[Brain MRI](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset/versions/1?resource=download)
-2.[RSNA](https://www.kaggle.com/competitions/rsna-pneumonia-detection-challenge/data)  3.[OCT](https://pan.baidu.com/share/init?surl=72rKu7_T5PDZ5ZyHCAxGdg)
+2.[RSNA](https://www.kaggle.com/competitions/rsna-pneumonia-detection-challenge/data)  3.[OCT](https://pan.baidu.com/share/init?surl=72rKu7_T5PDZ5ZyHCAxGdg) cgld
 
 #### Contact
 If you have any question, please contact whd@guet.edu.cn.
